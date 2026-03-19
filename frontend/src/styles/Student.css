@@ -1,0 +1,17 @@
+.green-theme {
+  background-color: #f0fff4;
+  color: #1a472a;
+}
+
+.student-dashboard-content {
+  display: flex;
+  min-height: 100vh;
+}
+
+.student-main {
+  flex: 1;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-left: 2px solid #c6f6d5;
+  transition: all 0.3s ease;
+}
